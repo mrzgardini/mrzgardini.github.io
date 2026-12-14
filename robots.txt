@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrzgardini.github.io/sitemap.xml
